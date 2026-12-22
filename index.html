@@ -1,0 +1,66 @@
+# Publicera DJ Now Playing på GitHub Pages (Steg för steg)
+
+Med **GitHub Pages** får du en gratis, egen `https://`-adress som fungerar direkt i TV:ns webbläsare, i mobilen och med Spotify-inloggning — utan att datorn behöver vara igång.
+
+---
+
+## Steg 1: Exportera och döp om filen
+1. Klicka på **Exportera** (eller spara ned koden) för `dj-now-playing.html` till din dator.
+2. Döp om filen till exakt **`index.html`**.
+   * *Varför?* Då blir din webbadress snygg och kort, utan att du behöver skriva filnamnet på slutet.
+
+---
+
+## Steg 2: Skapa ett GitHub-konto och ett projekt (Repository)
+1. Gå till [github.com](https://github.com) och logga in (eller skapa ett gratis konto).
+2. Klicka på **`+`**-ikonen uppe till höger och välj **New repository**.
+3. Fyll i följande:
+   * **Repository name:** t.ex. `dj-visualizer`
+   * **Synlighet:** Välj **Public** *(krävs för gratis GitHub Pages)*.
+4. Klicka på den gröna knappen **Create repository**.
+
+---
+
+## Steg 3: Ladda upp din `index.html`
+1. På den tomma projektsidan, klicka på den blå länken **uploading an existing file** (mitt på sidan).
+2. Dra och släpp din **`index.html`**-fil i rutan.
+3. Scrolla längst ned och klicka på den gröna knappen **Commit changes**.
+
+---
+
+## Steg 4: Aktivera GitHub Pages
+1. Klicka på fliken **Settings** (kugghjulet) högst upp i ditt projekt.
+2. Klicka på **Pages** i vänstermenyn (under *Code and automation*).
+3. Under **Build and deployment → Branch**:
+   * Byt från `None` till **`main`**.
+   * Låt mappen stå kvar på **`/ (root)`**.
+   * Klicka på **Save**.
+4. Vänta **1–2 minuter** och ladda sedan om sidan. Högst upp på Pages-sidan dyker nu din färdiga adress upp:
+   > `https://DITT-ANVÄNDARNAMN.github.io/dj-visualizer/`
+
+---
+
+## Steg 5: Koppla in Spotify (valfritt)
+Nu när du har en riktig `https://`-adress fungerar Spotify-inloggningen:
+1. Öppna din nya GitHub Pages-länk i webbläsaren.
+2. Öppna **Inställningar → DJ-källa** och välj **Spotify (Now Playing)**.
+3. Klicka på **Kopiera URI**.
+4. Gå till [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), skapa en app (välj *Web API*), gå till appens **Settings** och klistra in din kopierade adress under **Redirect URIs** → klicka **Save**.
+5. Kopiera din **Client ID** från Spotify-appen, klistra in den i visualizerns inställningar och klicka **Logga in med Spotify**.
+
+---
+
+## Steg 6: Öppna på TV:n
+* Öppna din `https://`-adress i TV:ns inbyggda webbläsare och spara den som bokmärke.
+* Du kan även lägga till dina favoritinställningar direkt i bokmärkeslänken, t.ex.:
+  `https://DITT-ANVÄNDARNAMN.github.io/dj-visualizer/?mode=spotify&layout=editorial&scene=5`
+* Om TV:ns webbläsare känns lite seg, öppna **Inställningar → Visualizer & Ljud** och sänk **Max bildfrekvens (FPS)** till `24` eller `30 FPS`.
+
+---
+
+## Så uppdaterar du appen senare
+Om du gör ändringar i koden i framtiden:
+1. Gå in i ditt projekt på GitHub.
+2. Klicka på **Add file → Upload files**.
+3. Dra in din nya **`index.html`** (med exakt samma namn) och klicka **Commit changes**.
+4. Inom 1–2 minuter är nya versionen live på samma adress.
